@@ -632,9 +632,7 @@ function finishExam(timeUp){
 function examStartHTML(){
   var e = store.exam;
   var h = '<div class="card"><h2 class="h2">'+((e&&e.done)?'Take another practice exam':'Practice exam')+'</h2>'+
-    '<p class="hint">60 questions drawn at random in the same proportions as your real Fall Final: '+
-    'Unit 0 eight, Unit 1 sixteen, Unit 2 fifteen, Unit 3 twenty-one. Nothing is graded until you finish, '+
-    'and your exam score is kept separate from your practice stats.</p><div class="nav">';
+    '<div class="nav">';
   EXAM_LIMITS.forEach(function(L){
     h += '<button class="btn'+(L[1]?' ghost':' ghost')+'" type="button" data-lim="'+L[1]+'">'+L[0]+'</button>';
   });

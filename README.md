@@ -18,24 +18,16 @@ it, or host the folder on GitHub Pages.
 **Eleven diagrams**, nine drawn inline as SVG and two as files (`sequence-change.svg`,
 `enzyme-rate.svg`), all in the winter palette.
 
-**Four tabs**
+**Tabs**
 
 1. **Practice Test.** Unit filters plus Mixed, Missed only and Flagged, with live counts.
    Toggles for Unseen first, Shuffle questions and Shuffle answers. Each unit keeps its own
    accent colour so a mixed run stays readable. Before answering, students can mark **how sure
    they are**: Sure, Unsure or Guessing. Students answer first and find out after: no hint, no
    answer and no reasoning appears before they commit.
-2. **Exam Mode.** A 60-question practice exam drawn at random in the **same proportions as your
-   real Fall Final**: Unit 0 eight, Unit 1 sixteen, Unit 2 fifteen, Unit 3 twenty-one. Time
-   chips of 60 minutes, 90 minutes or no limit, with a countdown that auto-submits at zero and
-   survives a reload. A numbered palette jumps between questions, answers save as they go, and
-   nothing is graded until a two-step Finish. The report gives the score, the score by unit as
-   bars in the unit colours, the most common mistake types on that exam, and every missed
-   question with both explanations and where to review. Past attempts are listed with date,
-   score and minutes. **Exam results never change the practice stats.**
-3. **Additional Practice Tools.** 125 vocabulary flashcards, 70 root words, a Distractor
+2. **Additional Practice Tools.** 125 vocabulary flashcards, 70 root words, a Distractor
    Autopsy built from all 387 wrong answers, and six sorting drills.
-4. **My Review.** Opens with **Your top mistakes**: the three most common thinking errors from
+3. **My Review.** Opens with **Your top mistakes**: the three most common thinking errors from
    recent wrong answers, each with a fix tip, and tapping one filters to the questions it came
    from. Six filters: Missed, Flagged, **Confident misses** (wrong but marked Sure),
    **Lucky guesses** (right but marked Unsure or Guessing), All answered, and Correct.
@@ -76,8 +68,7 @@ slot stays empty.
 
 **No live quiz or exam items were reused.** Your Google Forms quizzes, the unit exams and the
 Fall Final are active assessments and were left untouched. The Fall Final PDF was read only to
-count how many questions each unit gets, so Exam Mode matches its weighting, and to check
-coverage.
+count how many questions each unit gets and to check coverage, never for question wording.
 
 Unit 0 and the Unit 2 membrane questions were written fresh. Everything else was curated from
 the Unit 1 Macromolecules, Unit 2 Practice and Unit 3 Practice banks. Vocabulary and root words
@@ -104,9 +95,6 @@ questions appear but mistake types never show, `mistakes.js` did not come across
   key, so **student progress from the earlier version carries over**. Unit accents were shifted
   into the winter range: Unit 0 glacier teal, Unit 1 evergreen, Unit 2 periwinkle, Unit 3
   holly red. Correct and incorrect colours are untouched.
-- **Exam Mode proportions** come from the real Fall Final (8 / 17 / 16 / 22 out of 63 content
-  questions), scaled to 60. Change `EXAM_MIX` near the top of the script in `index.html` to
-  adjust, and `EXAM_LIMITS` for the time chips.
 - **Your Fall Final's Root Words & Vocabulary section is empty.** The header is on the form with
   no questions under it. This site already practises that material, so students are covered
   either way.
