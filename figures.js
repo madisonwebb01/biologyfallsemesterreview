@@ -1,8 +1,8 @@
 // Diagrams drawn for this practice test. All inline SVG, no external files.
 // Palette rethemed for the semester review (neutral, not any one unit).
 (function () {
-  var NAVY = "#1F1D24", A1 = "#3C7A4A", A2 = "#5A9B70", A3 = "#9BC4D4",
-      A5 = "#7FCFA3", A6 = "#CDEBD6", INK = "#1F1D24";
+  var NAVY = "#123c63", A1 = "#3C7A4A", A2 = "#5A9B70", A3 = "#9BC4D4",
+      A5 = "#7FCFA3", A6 = "#d9ebf6", INK = "#123c63", HOLLY = "#b3263e";
 
   function wrap(vb, inner) {
     return '<svg viewBox="' + vb + '" xmlns="http://www.w3.org/2000/svg" role="img" ' +
@@ -229,6 +229,68 @@
     s += arrow(4, 56, 112, 128, 112);     // ribosome
     s += arrow(5, 212, 14, 184, 48);      // pili
     F.prokaryoteCell = { cap: "A prokaryotic cell diagram with five numbered arrows. Arrow 1 points to the nucleoid region, an open area holding a coiled DNA strand with no membrane around it. Arrow 2 points to the single long whip-like flagellum at one end. Arrow 3 points to the capsule, the outer coating around the whole cell. Arrow 4 points to a small ribosome dot in the cytoplasm. Arrow 5 points to the pili, several short projections on the outside of the cell.", svg: wrap("0 0 500 288", s) };
+  })();
+
+  /* Unit 0: a class data set shown as a histogram with a box plot above it,
+     the same pairing students meet on the final. The box plot carries the
+     median line, the quartile edges and a mean dot; the histogram carries the
+     shape and the modal bin. */
+  (function(){
+    var bins = [
+      [30,2],[35,8],[40,14],[45,18],[50,9],[55,5],[60,3],[65,2],[70,1],[75,1]
+    ];
+    var MINV = 30, MAXV = 80;                 // axis range in mm
+    var X0 = 62, X1 = 578;                    // plot area in user units
+    var sx = function(v){ return X0 + (v - MINV) / (MAXV - MINV) * (X1 - X0); };
+
+    var BOXTOP = 26, BOXH = 26;               // box plot strip
+    var BASE = 250, TOP = 96;                 // histogram baseline and ceiling
+    var MAXC = 18;
+    var sy = function(c){ return BASE - (c / MAXC) * (BASE - TOP); };
+
+    /* Quartiles chosen to agree with the bin counts above: with n = 63, Q1 is the
+       16th value (40-45 bin), the median is the 32nd (45-50) and Q3 is the 48th (50-55). */
+    var stats = { min:30, q1:42, med:46, q3:53, max:76, mean:50 };
+
+    var s = "";
+    // box plot
+    var cy = BOXTOP + BOXH/2;
+    s += '<line x1="'+sx(stats.min)+'" y1="'+cy+'" x2="'+sx(stats.q1)+'" y2="'+cy+'" stroke="'+NAVY+'" stroke-width="1.6"/>';
+    s += '<line x1="'+sx(stats.q3)+'" y1="'+cy+'" x2="'+sx(stats.max)+'" y2="'+cy+'" stroke="'+NAVY+'" stroke-width="1.6"/>';
+    s += '<line x1="'+sx(stats.min)+'" y1="'+(cy-7)+'" x2="'+sx(stats.min)+'" y2="'+(cy+7)+'" stroke="'+NAVY+'" stroke-width="1.6"/>';
+    s += '<line x1="'+sx(stats.max)+'" y1="'+(cy-7)+'" x2="'+sx(stats.max)+'" y2="'+(cy+7)+'" stroke="'+NAVY+'" stroke-width="1.6"/>';
+    s += '<rect x="'+sx(stats.q1)+'" y="'+BOXTOP+'" width="'+(sx(stats.q3)-sx(stats.q1))+'" height="'+BOXH+'" fill="'+A6+'" stroke="'+NAVY+'" stroke-width="1.6"/>';
+    s += '<line x1="'+sx(stats.med)+'" y1="'+BOXTOP+'" x2="'+sx(stats.med)+'" y2="'+(BOXTOP+BOXH)+'" stroke="'+NAVY+'" stroke-width="2.6"/>';
+    s += '<circle cx="'+sx(stats.mean)+'" cy="'+cy+'" r="4.2" fill="'+HOLLY+'"/>';
+    s += '<text x="'+sx(stats.med)+'" y="'+(BOXTOP-7)+'" text-anchor="middle" font-size="12" fill="'+NAVY+'">median</text>';
+    s += '<text x="'+sx(stats.mean)+'" y="'+(BOXTOP+BOXH+15)+'" text-anchor="middle" font-size="12" fill="'+HOLLY+'">mean</text>';
+    s += '<text x="'+sx(stats.q1)+'" y="'+(BOXTOP+BOXH+15)+'" text-anchor="middle" font-size="12" fill="'+NAVY+'">Q1</text>';
+    s += '<text x="'+sx(stats.q3)+'" y="'+(BOXTOP-7)+'" text-anchor="middle" font-size="12" fill="'+NAVY+'">Q3</text>';
+
+    // histogram bars
+    bins.forEach(function(b){
+      var x = sx(b[0]), w = sx(b[0]+5) - sx(b[0]);
+      if(!b[1]) return;
+      s += '<rect x="'+(x+1)+'" y="'+sy(b[1])+'" width="'+(w-2)+'" height="'+(BASE-sy(b[1]))+'" fill="'+A3+'" stroke="'+NAVY+'" stroke-width="1"/>';
+    });
+    // axes
+    s += '<line x1="'+X0+'" y1="'+BASE+'" x2="'+X1+'" y2="'+BASE+'" stroke="'+NAVY+'" stroke-width="1.6"/>';
+    s += '<line x1="'+X0+'" y1="'+BASE+'" x2="'+X0+'" y2="'+(TOP-8)+'" stroke="'+NAVY+'" stroke-width="1.6"/>';
+    [0,5,10,15].forEach(function(c){
+      s += '<line x1="'+(X0-5)+'" y1="'+sy(c)+'" x2="'+X0+'" y2="'+sy(c)+'" stroke="'+NAVY+'" stroke-width="1.2"/>';
+      s += '<text x="'+(X0-9)+'" y="'+(sy(c)+4)+'" text-anchor="end" font-size="12" fill="'+NAVY+'">'+c+'</text>';
+    });
+    for(var v=30; v<=80; v+=10){
+      s += '<line x1="'+sx(v)+'" y1="'+BASE+'" x2="'+sx(v)+'" y2="'+(BASE+5)+'" stroke="'+NAVY+'" stroke-width="1.2"/>';
+      s += '<text x="'+sx(v)+'" y="'+(BASE+19)+'" text-anchor="middle" font-size="12" fill="'+NAVY+'">'+v+'</text>';
+    }
+    s += '<text x="'+((X0+X1)/2)+'" y="'+(BASE+38)+'" text-anchor="middle" font-size="13" fill="'+NAVY+'">Leaf length (mm)</text>';
+    s += '<text x="18" y="'+((BASE+TOP)/2)+'" text-anchor="middle" font-size="13" fill="'+NAVY+'" transform="rotate(-90 18 '+((BASE+TOP)/2)+')">Number of leaves</text>';
+
+    F.leafStats = {
+      cap: "A class data set of 63 leaf lengths in millimetres, shown two ways. Above is a box plot: the left whisker starts at 30, the box runs from Q1 at 42 to Q3 at 53, a heavy line inside the box marks the median at 46, a filled dot marks the mean at 50, and the right whisker ends at 76. Below is a histogram in 5 mm bins. The bars rise from 2 leaves at 30 to 35 mm, to 8, then 14, then a tallest bar of 18 leaves at 45 to 50 mm, then fall away to 9, 5, 3, 2, 1 and 1, leaving a long low tail stretching to the right.",
+      svg: wrap("0 0 600 296", s)
+    };
   })();
 
   window.FIGURES = F;

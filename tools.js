@@ -130,6 +130,8 @@ window.REVIEW_SOURCES = {
   "Positive skew": "Measures of Central Tendency notes, the Statistical Distribution slide.",
   "Standard deviation": "Measures of Central Tendency notes, the Standard Deviation slides and the Ash Leaf class data.",
   "Box and whisker plot": "Measures of Central Tendency notes, the Box and Whisker Plot slides, and Part 2 of the Unit 0 Study Guide.",
+  "Interquartile range": "The Box and Whisker Plot slides in your Measures of Central Tendency notes. The IQR is the width of the box: Quartile 3 minus Quartile 1.",
+  "Characteristics of life": "The 0.1 Characteristics of Life reading and your 0.1 student worksheet, plus the scenarios you discussed in class.",
   "Reading graphs": "Part 2 of the Unit 0 Study Guide, and the Graph of the Week practice.",
   "Fluid mosaic model": "Cell Membrane and Transport notes, the Fluid Mosaic Model slide.",
   "Phospholipid bilayer": "Cell Membrane and Transport notes, the Phospholipids slide.",

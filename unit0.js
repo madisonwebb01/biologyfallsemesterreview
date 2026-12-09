@@ -168,6 +168,53 @@ window.BANK_UNIT0 = {
       ["Every year, because wolves prey on elk", 0, "What you know about predators does not override what the graph shows. Read the lines."],
       ["The graph does not give enough information to tell", 0, "It does. Both lines are plotted across the same years, so you can compare them directly at any point."]
     ]
+  },
+  {
+    n: 16,
+    topic: "Box and whisker plot",
+    fig: "leafStats",
+    stem: "A class measured 63 leaves. The results are shown below as a histogram with a box plot above it.<br><b>What is the median leaf length?</b>",
+    opts: [
+      ["42 mm", 0, "42 is the left edge of the box, which is Quartile 1. The median is the line inside the box."],
+      ["46 mm", 1, "Correct. The median is the heavy line drawn inside the box, which sits at 46 mm."],
+      ["50 mm", 0, "50 is the dot, which marks the mean. The mean and the median are not the same, and in a skewed set they sit apart."],
+      ["53 mm", 0, "53 is the right edge of the box, which is Quartile 3."]
+    ]
+  },
+  {
+    n: 17,
+    topic: "Interquartile range",
+    fig: "leafStats",
+    stem: "On the box plot above, Quartile 1 sits at 42 mm and Quartile 3 sits at 53 mm.<br><b>What is the IQR (interquartile range) of this data set?</b>",
+    opts: [
+      ["11 mm", 1, "Correct. The IQR is Quartile 3 minus Quartile 1, so 53 minus 42 gives 11 mm."],
+      ["46 mm", 0, "46 mm is the median, the line inside the box. The IQR is the width of the box, not the line in it."],
+      ["95 mm", 0, "That adds the two quartiles together. The IQR is a distance, so the quartiles get subtracted."],
+      ["46 mm to 76 mm", 0, "That runs from the median out to the largest value. The IQR is measured between the two quartiles only."]
+    ]
+  },
+  {
+    n: 18,
+    topic: "Interquartile range",
+    stem: "<b>What does the IQR tell you about a data set?</b>",
+    opts: [
+      ["The distance between the largest and smallest values", 0, "That is the range. The range uses the two whisker ends, while the IQR uses only the box."],
+      ["How spread out the middle half of the data is", 1, "Correct. A quarter of the data sits below Quartile 1 and a quarter above Quartile 3, so the box holds the middle 50% and the IQR measures its width."],
+      ["The value that appears most often", 0, "That is the mode, which a box plot does not show at all."],
+      ["How far each value sits from the mean on average", 0, "That is closer to standard deviation. The IQR is built from quartiles and ignores the mean entirely."]
+    ]
+  },
+  {
+    n: 19,
+    topic: "Positive skew",
+    fig: "leafStats",
+    stem: "Look at the shape of the histogram above, and at where the mean sits compared with the median.<br><b>How is this data set distributed?</b>",
+    opts: [
+      ["Normal distribution", 0, "A normal distribution is perfectly symmetrical, and the mean and median land in the same place. Here the bars pile up on the left and the mean sits to the right of the median."],
+      ["Positively skewed distribution", 1, "Correct. The lump of data is at the start and a long tail stretches to the right, which also pulls the mean above the median."],
+      ["Negatively skewed distribution", 0, "In a negative skew the lump follows the tail, so the tail would stretch to the left and the mean would sit below the median. Both are the other way round here."],
+      ["There is no distribution, because the bars are uneven", 0, "Uneven bars are what a distribution looks like. Every data set has a shape, and this one has a clear peak with a tail."]
+    ]
   }
   ]
 };

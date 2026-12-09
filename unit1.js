@@ -2,7 +2,7 @@
 // Curated for the semester review from the unit1 practice bank.
 window.BANK_UNIT1 = {
   id: "unit1",
-  name: "Unit 1: Properties of Water & Macromolecules",
+  name: "Unit 1: Characteristics of Life, Water & Macromolecules",
   questions: [
 
   // ---------- Vocabulary & Root Words ----------
@@ -403,5 +403,62 @@ window.BANK_UNIT1 = {
       ["Because they do not dissolve, they can pass through the cell membrane freely", 0, "A triglyceride is far too large to slip through the membrane, and a storage molecule that leaked out of the cell would be no use. Insolubility helps because stored fat does not disturb the cell's water balance."]
     ]
   },
+
+  // ---------- Characteristics of Life ----------
+  {
+    n: 36,
+    topic: "Characteristics of life",
+    stem: "A moth flies toward a porch light, and a Venus flytrap snaps shut when an insect brushes its trigger hairs.<br><b>Which characteristic of life do both of these show?</b>",
+    opts: [
+      ["Response to stimuli", 1, "Correct. A stimulus can be light, touch, temperature or a chemical. Receptors detect the change and the organism reacts, which is what both of these are doing."],
+      ["Growth and development", 0, "Neither organism is getting larger or becoming more specialised here. Both are reacting to something happening right now."],
+      ["Metabolism", 0, "Metabolism is the chemical reactions running inside cells. These are outward reactions to the environment, not the chemistry powering them."],
+      ["Homeostasis", 0, "Homeostasis holds internal conditions steady. Neither flying toward a light nor snapping a trap shut keeps anything inside the organism stable, because both are reactions to the outside world."]
+    ]
+  },
+  {
+    n: 37,
+    topic: "Characteristics of life",
+    stem: "A desert lizard moves into the shade when its body gets too warm, and a runner begins to sweat.<br><b>Which characteristic of life do both of these show?</b>",
+    opts: [
+      ["Reproduction", 0, "Neither organism is producing offspring. Both are managing conditions inside their own body."],
+      ["Evolution", 0, "Evolution is a change in a population across generations. These are changes within one individual, happening in minutes."],
+      ["Homeostasis", 1, "Correct. Both keep internal conditions stable when the outside changes, which is exactly what homeostasis means. Sweating and seeking shade are both feedback responses to rising temperature."],
+      ["Cells", 0, "Both organisms are made of cells, but that is true of every living thing all the time. It is not what these two behaviours have in common."]
+    ]
+  },
+  {
+    n: 38,
+    topic: "Characteristics of life",
+    stem: "A population of bacteria is treated with an antibiotic. A few survive, reproduce, and over many generations most of the population is no longer killed by that antibiotic.<br><b>Which characteristic of life does this show?</b>",
+    opts: [
+      ["Growth and development", 0, "The individual bacteria are not developing new body structures. What changed is which traits are common across the whole population."],
+      ["Response to stimuli", 0, "A response to a stimulus happens within an organism's own lifetime. This change took many generations and is inherited."],
+      ["Evolution", 1, "Correct. Evolution is a change in the genetic makeup of a population over generations, driven here by the survivors reproducing and passing on their traits."],
+      ["Homeostasis", 0, "Homeostasis keeps conditions stable inside one organism. This is a change spreading through a population."]
+    ]
+  },
+  {
+    n: 39,
+    topic: "Characteristics of life",
+    stem: "A muscle cell breaks down glucose to release energy and stores it in ATP, then uses that ATP to build new proteins.<br><b>Which characteristic of life does this show?</b>",
+    opts: [
+      ["Metabolism", 1, "Correct. Metabolism is the sum of the chemical reactions in a cell, including breaking molecules down to release energy and building new ones for growth and repair."],
+      ["DNA", 0, "The DNA characteristic is about storing genetic information and copying it before a cell divides. Nothing here is being stored, copied or inherited. Glucose is being broken down and ATP spent."],
+      ["Reproduction", 0, "The cell is powering its own work, not producing a new organism."],
+      ["Response to stimuli", 0, "Nothing in the environment triggered this. These reactions run continuously to keep the cell alive."]
+    ]
+  },
+  {
+    n: 40,
+    topic: "Characteristics of life",
+    stem: "A duck decoy carved from wood looks so much like a duck that real ducks land beside it.<br><b>Why is the decoy still not a living thing?</b>",
+    opts: [
+      ["It does not move on its own", 0, "Movement alone does not settle it. A car moves and is not alive, and a tree barely moves and is alive."],
+      ["It is not made of cells, and it has none of the other characteristics of life", 1, "Correct. Biologists decide by the whole list, and something counts as alive only when it has all of the characteristics. The decoy has none of them, starting with not being built from cells."],
+      ["It was made by a person rather than born", 0, "How something came to exist is not one of the characteristics. Bacteria grown in a lab are still alive."],
+      ["It is the wrong size and shape to be alive", 0, "Living things range from a single bacterium to a blue whale. Size and shape are not on the list."]
+    ]
+  }
   ]
 };

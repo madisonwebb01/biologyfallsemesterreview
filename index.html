@@ -4,54 +4,61 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Biology Semester Review</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232E3159'/%3E%3Cpath d='M7 22h4v-7H7zM14 22h4V9h-4zM21 22h4v-11h-4z' fill='%23EFEDE9'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23123c63'/%3E%3Cg stroke='%23ffffff' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M32 12v40M14.7 22l34.6 20M14.7 42l34.6-20'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Ovo&family=Albert+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#EFEDE9;
-  --edge:#DCD8D2;
-  --card:#FFFFFF;
-  --ink:#1F1D24;
-  --body:#4A4751;
-  --primary:#2E3159;
-  --primary-soft:#4C5088;
-  --u0:#1781A1;
-  --u1:#3C7A4A;
-  --u2:#7A5BA6;
-  --u3:#C4604F;
+  --bg:#f2f8fc;
+  --edge:#d3e3ee;
+  --card:#ffffff;
+  --ink:#1b2733;
+  --body:#4a5966;
+  --deep:#123c63;
+  --glacier:#1d5f86;
+  --frost:#d9ebf6;
+  --soft:#eaf4fa;
+  --u0:#1d7fa6;
+  --u1:#2f7d4f;
+  --u2:#6b5ca8;
+  --u3:#b3263e;
   --ok-fg:#0f7a5a;
-  --ok-bg:#E6F4EE;
-  --no-fg:#A3283C;
-  --no-bg:#FBEAEC;
+  --ok-bg:#e6f7f0;
+  --no-fg:#a3283c;
+  --no-bg:#fdeaee;
   --radius:13px;
-  --shadow:0 2px 10px rgba(46,49,89,.09);
+  --shadow:0 1px 2px rgba(18,60,99,.07), 0 6px 20px rgba(18,60,99,.09);
 }
-html,:root{background:var(--paper);}
+html,:root{background:var(--bg);}
 *{box-sizing:border-box;}
 body{
-  margin:0;background:var(--paper);color:var(--ink);
+  margin:0;background:var(--bg);color:var(--ink);
   font-family:'Albert Sans',system-ui,-apple-system,Segoe UI,sans-serif;
   font-size:16px;line-height:1.5;overflow-x:hidden;
+  background-image:radial-gradient(40rem 26rem at 108% -8%, #d8eaf6, transparent 70%),
+    radial-gradient(30rem 22rem at -10% 110%, #d8eaf6, transparent 70%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cg stroke='%23b9d8ec' stroke-width='1.6' stroke-linecap='round' fill='none'%3E%3Cg transform='translate(40 46)'%3E%3Cpath d='M0-11V11M-9.5-5.5 9.5 5.5M-9.5 5.5 9.5-5.5M-3-8 0-5 3-8M-3 8 0 5 3 8'/%3E%3C/g%3E%3Cg transform='translate(160 120) scale(.7)'%3E%3Cpath d='M0-11V11M-9.5-5.5 9.5 5.5M-9.5 5.5 9.5-5.5M-3-8 0-5 3-8M-3 8 0 5 3 8'/%3E%3C/g%3E%3Cg transform='translate(90 180) scale(.5)'%3E%3Cpath d='M0-11V11M-9.5-5.5 9.5 5.5M-9.5 5.5 9.5-5.5'/%3E%3C/g%3E%3C/g%3E%3Cg fill='%23c8e1f1'%3E%3Ccircle cx='120' cy='30' r='2.2'/%3E%3Ccircle cx='190' cy='200' r='1.8'/%3E%3Ccircle cx='20' cy='140' r='1.6'/%3E%3Ccircle cx='200' cy='60' r='1.4'/%3E%3C/g%3E%3C/svg%3E");
+  background-attachment:fixed;
 }
-.wrap{max-width:880px;margin:0 auto;padding:22px 16px 60px;}
-h1{font-family:'Ovo',Georgia,serif;font-weight:400;color:var(--primary);font-size:31px;line-height:1.15;margin:0 0 3px;}
+.wrap{max-width:900px;margin:0 auto;padding:22px 16px 60px;}
+h1{font-family:'Ovo',Georgia,serif;font-weight:400;color:var(--deep);font-size:31px;line-height:1.15;margin:0 0 3px;}
 .sub{color:var(--body);margin:0 0 18px;font-size:14.5px;}
+.sub::before{content:"\2744";margin-right:6px;color:#4f9fcf;}
 
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:18px;}
 .stat{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:12px 13px;}
 .stat .k{font-size:11.5px;letter-spacing:.03em;text-transform:uppercase;color:var(--body);font-weight:600;line-height:1.3;}
-.stat .v{font-family:'Ovo',Georgia,serif;font-size:26px;color:var(--primary);margin-top:2px;line-height:1.1;}
+.stat .v{font-family:'Ovo',Georgia,serif;font-size:26px;color:var(--deep);margin-top:2px;line-height:1.1;}
 
 .tabrow{display:flex;align-items:center;gap:8px;margin-bottom:16px;}
 .tabs{display:flex;gap:6px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;}
 .tabs::-webkit-scrollbar{display:none;}
-.tab{flex:0 0 auto;background:var(--card);border:2px solid transparent;color:var(--body);
+.tab{flex:0 0 auto;background:var(--card);border:1px solid var(--edge);color:var(--glacier);
   font-family:inherit;font-weight:700;font-size:14px;padding:11px 15px;min-height:44px;
   border-radius:999px;cursor:pointer;white-space:nowrap;}
-.tab[aria-selected="true"]{background:var(--primary);color:#fff;}
-.resetbtn{flex:0 0 auto;background:transparent;border:2px solid var(--edge);color:var(--body);
+.tab[aria-selected="true"]{background:var(--glacier);color:#fff;border-color:var(--glacier);}
+.resetbtn{flex:0 0 auto;background:transparent;border:1px solid var(--edge);color:var(--body);
   font-family:inherit;font-weight:700;font-size:13px;padding:10px 13px;min-height:44px;
   border-radius:999px;cursor:pointer;white-space:nowrap;}
 .resetbtn.armed{border-color:var(--no-fg);color:var(--no-fg);background:var(--no-bg);}
@@ -61,76 +68,121 @@ h1{font-family:'Ovo',Georgia,serif;font-weight:400;color:var(--primary);font-siz
 
 .chiprow{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px;margin-bottom:9px;flex-wrap:nowrap;}
 .chiprow::-webkit-scrollbar{display:none;}
-.chip{flex:0 0 auto;background:var(--card);border:2px solid transparent;color:var(--body);
+.chip{flex:0 0 auto;background:var(--card);border:1px solid var(--edge);color:var(--glacier);
   font-family:inherit;font-weight:600;font-size:13.5px;padding:10px 13px;min-height:44px;
   border-radius:999px;cursor:pointer;white-space:nowrap;}
-.chip[aria-pressed="true"]{background:var(--primary);color:#fff;}
-.chip:disabled{opacity:.42;cursor:default;}
-.chip.u0[aria-pressed="true"]{background:var(--u0);}
-.chip.u1[aria-pressed="true"]{background:var(--u1);}
-.chip.u2[aria-pressed="true"]{background:var(--u2);}
-.chip.u3[aria-pressed="true"]{background:var(--u3);}
+.chip[aria-pressed="true"]{background:var(--glacier);color:#fff;border-color:var(--glacier);}
+.chip:disabled{cursor:default;background:var(--bg);color:#9aa8b4;border-color:#e3ecf3;}
+.chip.u0[aria-pressed="true"]{background:var(--u0);border-color:var(--u0);}
+.chip.u1[aria-pressed="true"]{background:var(--u1);border-color:var(--u1);}
+.chip.u2[aria-pressed="true"]{background:var(--u2);border-color:var(--u2);}
+.chip.u3[aria-pressed="true"]{background:var(--u3);border-color:var(--u3);}
 .hint{font-size:13px;color:var(--body);margin:0 0 12px;}
 
 .toggles{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:16px;}
 .tg{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;color:var(--body);cursor:pointer;min-height:44px;}
-.tg input{width:17px;height:17px;accent-color:var(--primary);cursor:pointer;}
+.tg input{width:17px;height:17px;accent-color:var(--glacier);cursor:pointer;}
 
 .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;margin-bottom:16px;}
+.h2{font-family:'Ovo',Georgia,serif;font-weight:400;font-size:21px;color:var(--deep);margin:0 0 6px;}
 .meta{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:12px;}
-.metaline{font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;font-weight:700;line-height:1.4;color:var(--primary-soft);}
+.metaline{font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;font-weight:700;line-height:1.4;color:var(--glacier);}
 .metaline.u0{color:var(--u0);} .metaline.u1{color:var(--u1);}
 .metaline.u2{color:var(--u2);} .metaline.u3{color:var(--u3);}
-.flag{flex:0 0 auto;background:transparent;border:2px solid var(--edge);color:var(--body);
+.flag{flex:0 0 auto;background:transparent;border:1px solid var(--edge);color:var(--body);
   font-family:inherit;font-weight:700;font-size:12.5px;padding:9px 12px;min-height:44px;
   border-radius:999px;cursor:pointer;white-space:nowrap;}
 .flag[aria-pressed="true"]{background:#FBF3DC;border-color:#D9A441;color:#8A6412;}
-.bar{height:5px;background:var(--paper);border-radius:999px;overflow:hidden;margin-bottom:16px;}
-.bar i{display:block;height:100%;background:var(--primary-soft);border-radius:999px;transition:width .25s ease;}
-.bar i.u0{background:var(--u0);} .bar i.u1{background:var(--u1);}
-.bar i.u2{background:var(--u2);} .bar i.u3{background:var(--u3);}
+.bar{height:5px;background:var(--frost);border-radius:999px;overflow:hidden;margin-bottom:16px;}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#4f9fcf,#123c63);border-radius:999px;transition:width .25s ease;}
 .stem{font-family:'Ovo',Georgia,serif;font-size:19px;line-height:1.45;color:var(--ink);margin-bottom:14px;}
 .stem b{font-family:'Albert Sans',sans-serif;font-weight:700;}
-.figbox{background:#FAF9F7;border:1px solid var(--edge);border-radius:10px;padding:12px;margin-bottom:14px;}
+.figbox{background:var(--soft);border:1px solid var(--edge);border-radius:10px;padding:12px;margin-bottom:14px;}
 .figbox img,.figbox svg{width:100%;height:auto;display:block;}
 .figcap{font-size:12px;color:var(--body);margin-top:8px;line-height:1.45;}
+
+.conf{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:12px;}
+.conf .lab{font-size:12.5px;color:var(--body);font-weight:600;margin-right:2px;}
+.cchip{background:var(--card);border:1px solid var(--edge);color:var(--glacier);font-family:inherit;
+  font-weight:600;font-size:13px;padding:9px 13px;min-height:44px;border-radius:999px;cursor:pointer;}
+.cchip[aria-pressed="true"]{background:var(--frost);border-color:var(--glacier);color:var(--deep);}
+
 .banner{border-radius:10px;padding:11px 14px;font-weight:700;font-size:14.5px;margin-bottom:13px;}
 .banner.ok{background:var(--ok-bg);color:var(--ok-fg);}
 .banner.no{background:var(--no-bg);color:var(--no-fg);}
+.mistag{background:var(--soft);border-left:3px solid var(--glacier);border-radius:0 8px 8px 0;
+  padding:10px 13px;margin-bottom:13px;font-size:13.5px;color:var(--body);}
+.mistag b{color:var(--deep);}
+.mistag .tip{display:block;margin-top:4px;}
 .opts{display:flex;flex-direction:column;gap:9px;}
-.opt{display:block;width:100%;text-align:left;background:#FBFAF9;border:2px solid var(--edge);
+.opt{display:block;width:100%;text-align:left;background:#fbfdff;border:1px solid var(--edge);
   border-radius:10px;padding:13px 15px;min-height:44px;cursor:pointer;font-family:inherit;
   font-size:15.5px;line-height:1.45;color:var(--ink);}
-.opt:hover:not(:disabled){border-color:var(--primary-soft);}
+.opt:hover:not(:disabled){border-color:var(--glacier);background:var(--soft);}
 .opt:disabled{cursor:default;}
 .opt.correct{border-color:var(--ok-fg);background:var(--ok-bg);}
 .opt.wrong{border-color:var(--no-fg);background:var(--no-bg);}
 .why{font-size:14px;line-height:1.5;color:var(--body);margin-top:8px;padding-left:2px;}
 .why.ok{color:var(--ok-fg);} .why.no{color:var(--no-fg);}
 .src{font-size:13.5px;color:var(--body);margin-top:14px;padding-top:12px;border-top:1px solid var(--edge);}
-.src b{color:var(--primary);font-weight:700;}
+.src b{color:var(--deep);font-weight:700;}
 .nav{display:flex;gap:9px;flex-wrap:wrap;}
-.btn{background:var(--primary);color:#fff;border:2px solid var(--primary);font-family:inherit;
+.btn{background:var(--glacier);color:#fff;border:1px solid var(--glacier);font-family:inherit;
   font-weight:700;font-size:14.5px;padding:12px 20px;min-height:44px;border-radius:999px;cursor:pointer;}
-.btn.ghost{background:transparent;color:var(--primary);}
+.btn.ghost{background:transparent;color:var(--glacier);border-color:var(--edge);}
+.btn.armed{background:var(--no-bg);color:var(--no-fg);border-color:var(--no-fg);}
 .btn:disabled{opacity:.4;cursor:default;}
 
+/* exam */
+.examhead{position:sticky;top:0;z-index:5;}
+.exrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;}
+.exrow b{color:var(--deep);}
+.timer{font-weight:700;color:var(--glacier);font-variant-numeric:tabular-nums;}
+.timer.low{color:var(--no-fg);}
+.palette{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:4px;}
+.pbtn{border:1px solid var(--edge);background:var(--card);color:var(--body);border-radius:7px;
+  font-family:inherit;font-size:12px;font-weight:700;padding:7px 0;cursor:pointer;min-height:32px;}
+.pbtn.done{background:var(--frost);border-color:var(--glacier);color:var(--deep);}
+.pbtn.cur{outline:2px solid var(--glacier);outline-offset:1px;}
+.secbars{display:grid;gap:8px;margin:12px 0 4px;}
+.sbrow{display:grid;grid-template-columns:1fr 2fr auto;gap:10px;align-items:center;font-size:13.5px;}
+.sbname{display:flex;align-items:center;gap:7px;font-weight:600;}
+.udot{width:10px;height:10px;border-radius:50%;flex:0 0 auto;}
+.sbtrack{background:var(--frost);height:9px;border-radius:999px;overflow:hidden;}
+.sbtrack i{display:block;height:100%;border-radius:999px;}
+.sbval{font-variant-numeric:tabular-nums;color:var(--body);font-weight:600;}
+.subh{font-family:'Ovo',Georgia,serif;font-weight:400;color:var(--deep);font-size:17px;margin:18px 0 8px;}
+.mrow{background:var(--soft);border-radius:9px;padding:11px 13px;margin-bottom:8px;font-size:13.5px;color:var(--body);}
+.mrow b{color:var(--deep);}
+.pill{display:inline-block;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:700;}
+.pill.bad{background:var(--no-bg);color:var(--no-fg);}
+.pill.ok{background:var(--ok-bg);color:var(--ok-fg);}
+.pill.fl{background:#FBF3DC;color:#8A6412;}
+.mbtn{display:flex;gap:11px;width:100%;text-align:left;border:1px solid var(--edge);cursor:pointer;
+  align-items:flex-start;font-family:inherit;}
+.mbtn[aria-pressed="true"]{border-color:var(--glacier);background:var(--frost);}
+.mrank{font-family:'Ovo',Georgia,serif;font-size:19px;color:var(--glacier);line-height:1;}
+.hist ol{margin:6px 0 0;padding-left:20px;font-size:13.5px;color:var(--body);}
+.exitem{border-top:1px solid var(--edge);padding-top:14px;margin-top:14px;}
+.rchoice{border-radius:9px;padding:10px 13px;margin-bottom:8px;font-size:14px;}
+.rchoice.w{background:var(--no-bg);} .rchoice.c{background:var(--ok-bg);}
+
 .toolcard{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;margin-bottom:16px;}
-.toolcard h2{font-family:'Ovo',Georgia,serif;font-weight:400;font-size:21px;color:var(--primary);margin:0 0 4px;}
+.toolcard h2{font-family:'Ovo',Georgia,serif;font-weight:400;font-size:21px;color:var(--deep);margin:0 0 4px;}
 .toolcard p.note{font-size:13.5px;color:var(--body);margin:0 0 14px;}
-.flip{background:#FBFAF9;border:2px solid var(--edge);border-radius:10px;padding:26px 18px;
+.flip{background:#fbfdff;border:1px solid var(--edge);border-radius:10px;padding:26px 18px;
   min-height:128px;display:flex;align-items:center;justify-content:center;text-align:center;
   font-family:'Ovo',Georgia,serif;font-size:19px;line-height:1.45;color:var(--ink);cursor:pointer;}
-.flip.back{background:#F5F3F0;border-color:var(--primary-soft);font-size:16px;font-family:'Albert Sans',sans-serif;}
+.flip.back{background:var(--soft);border-color:var(--glacier);font-size:16px;font-family:'Albert Sans',sans-serif;}
 .counter{font-size:13px;color:var(--body);margin-top:10px;}
 
 .rev{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;margin-bottom:12px;}
 .rev .q{font-family:'Ovo',Georgia,serif;font-size:17px;line-height:1.45;margin-bottom:11px;}
 .rev .line{font-size:14px;line-height:1.5;margin-bottom:6px;}
-.rev .line .lab{font-weight:700;color:var(--primary);}
+.rev .line .lab{font-weight:700;color:var(--deep);}
 .empty{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px;
   text-align:center;color:var(--body);font-size:14.5px;}
-.empty a{color:var(--primary);font-weight:700;cursor:pointer;text-decoration:underline;}
+.empty a{color:var(--glacier);font-weight:700;cursor:pointer;text-decoration:underline;}
 
 footer{margin-top:30px;font-size:12.5px;color:var(--body);line-height:1.6;text-align:center;}
 
@@ -152,6 +204,10 @@ footer{margin-top:30px;font-size:12.5px;color:var(--body);line-height:1.6;text-a
   .meta{margin-bottom:10px;}
   .bar{margin-bottom:12px;}
   .stem{font-size:17.5px;margin-bottom:12px;}
+  .palette{grid-template-columns:repeat(10,minmax(0,1fr));}
+  .examhead{position:static;}
+  .sbrow{grid-template-columns:1fr auto;grid-template-areas:"n v" "t t";}
+  .sbname{grid-area:n;} .sbval{grid-area:v;} .sbtrack{grid-area:t;}
   #p-test{padding-bottom:42vh;}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important;scroll-behavior:auto !important;}}
@@ -160,7 +216,7 @@ footer{margin-top:30px;font-size:12.5px;color:var(--body);line-height:1.6;text-a
 <body>
 <div class="wrap">
   <h1>Biology Semester Review</h1>
-  <p class="sub">Units 0 through 3. 120 questions, built from your own notes, labs and readings.</p>
+  <p class="sub">Units 0 through 3, built from your own notes, labs and readings.</p>
 
   <div class="stats">
     <div class="stat"><div class="k">Questions seen</div><div class="v" id="s-seen">0 / 0</div></div>
@@ -172,6 +228,7 @@ footer{margin-top:30px;font-size:12.5px;color:var(--body);line-height:1.6;text-a
   <div class="tabrow">
     <div class="tabs" role="tablist">
       <button class="tab" role="tab" aria-selected="true" data-panel="p-test">Practice Test</button>
+      <button class="tab" role="tab" aria-selected="false" data-panel="p-exam">Exam Mode</button>
       <button class="tab" role="tab" aria-selected="false" data-panel="p-tools">Additional Practice Tools</button>
       <button class="tab" role="tab" aria-selected="false" data-panel="p-rev">My Review</button>
     </div>
@@ -188,6 +245,8 @@ footer{margin-top:30px;font-size:12.5px;color:var(--body);line-height:1.6;text-a
     </div>
     <div id="qhost"></div>
   </section>
+
+  <section class="panel" id="p-exam"></section>
 
   <section class="panel" id="p-tools">
     <div class="chiprow" id="toolunits"></div>
@@ -228,6 +287,7 @@ footer{margin-top:30px;font-size:12.5px;color:var(--body);line-height:1.6;text-a
   </section>
 
   <section class="panel" id="p-rev">
+    <div id="miscard"></div>
     <div class="chiprow" id="revfilters"></div>
     <div id="revhost"></div>
   </section>
@@ -244,41 +304,71 @@ footer{margin-top:30px;font-size:12.5px;color:var(--body);line-height:1.6;text-a
 <script src="unit2.js"></script>
 <script src="unit3.js"></script>
 <script src="tools.js"></script>
+<script src="mistakes.js"></script>
 <script>
 (function(){
 "use strict";
 
 var UNITS = [
-  {key:"unit0", u:0, short:"Unit 0", bank:window.BANK_UNIT0},
-  {key:"unit1", u:1, short:"Unit 1", bank:window.BANK_UNIT1},
-  {key:"unit2", u:2, short:"Unit 2", bank:window.BANK_UNIT2},
-  {key:"unit3", u:3, short:"Unit 3", bank:window.BANK_UNIT3}
+  {key:"unit0", u:0, short:"Unit 0", color:"#1d7fa6", bank:window.BANK_UNIT0},
+  {key:"unit1", u:1, short:"Unit 1", color:"#2f7d4f", bank:window.BANK_UNIT1},
+  {key:"unit2", u:2, short:"Unit 2", color:"#6b5ca8", bank:window.BANK_UNIT2},
+  {key:"unit3", u:3, short:"Unit 3", color:"#b3263e", bank:window.BANK_UNIT3}
 ];
 
-var ALL = [];
+/* Drawn in the same proportions as the real Fall Final: 8 / 17 / 16 / 22 out of 63. */
+var EXAM_MIX = [["unit0",8],["unit1",16],["unit2",15],["unit3",21]];
+var EXAM_LIMITS = [["60 minutes",60],["90 minutes",90],["No time limit",0]];
+
+var ALL = [], BYID = {};
 UNITS.forEach(function(s){
   (s.bank.questions||[]).forEach(function(q){
-    ALL.push({uid:s.key+"-"+q.n, sec:s.key, u:s.u, secName:s.bank.name, short:s.short,
-              topic:q.topic, stem:q.stem, fig:q.fig, opts:q.opts});
+    var o = {uid:s.key+"-"+q.n, sec:s.key, u:s.u, color:s.color, secName:s.bank.name,
+             short:s.short, topic:q.topic, stem:q.stem, fig:q.fig, opts:q.opts};
+    ALL.push(o); BYID[o.uid] = o;
   });
 });
+var MISTAKES = window.MISTAKES || {}, MIS = window.MIS || {};
+var HASMIS = !!window.MISTAKES;
 
 var KEY = "semesterreview.v1";
-var store = {answers:{}, flags:{}};
+var store = {answers:{}, flags:{}, hist:[], exam:null, exams:[]};
 try{
   var raw = localStorage.getItem(KEY);
-  if(raw){ var p = JSON.parse(raw); if(p && typeof p === "object"){ store.answers = p.answers||{}; store.flags = p.flags||{}; } }
+  if(raw){ var p = JSON.parse(raw); if(p && typeof p === "object"){
+    store.answers = p.answers||{}; store.flags = p.flags||{};
+    store.hist = p.hist||[]; store.exam = p.exam||null; store.exams = p.exams||[];
+  } }
 }catch(e){}
+Object.keys(store.answers).forEach(function(k){ if(!BYID[k]) delete store.answers[k]; });
+Object.keys(store.flags).forEach(function(k){ if(!BYID[k]) delete store.flags[k]; });
 function save(){ try{ localStorage.setItem(KEY, JSON.stringify(store)); }catch(e){} }
 
-var view = "mixed", order = [], idx = 0, answered = null, optOrder = null;
+var view = "mixed", order = [], idx = 0, answered = null, optOrder = null, pendingConf = null;
 
-function byUid(uid){ for(var i=0;i<ALL.length;i++){ if(ALL[i].uid===uid) return ALL[i]; } return null; }
+function byUid(uid){ return BYID[uid] || null; }
 function missedList(){ return Object.keys(store.answers).filter(function(k){ return store.answers[k] && store.answers[k].correct===false; }); }
 function flaggedList(){ return Object.keys(store.flags).filter(function(k){ return store.flags[k]; }); }
 function answeredList(){ return Object.keys(store.answers); }
 function correctList(){ return Object.keys(store.answers).filter(function(k){ return store.answers[k] && store.answers[k].correct===true; }); }
+function confOf(uid){ var a = store.answers[uid]; return a ? a.conf||null : null; }
+function misOf(uid){ var a = store.answers[uid]; return a ? a.mis||null : null; }
+function isConfMiss(uid){ var a = store.answers[uid]; return !!a && a.correct===false && a.conf==="sure"; }
+function isLucky(uid){ var a = store.answers[uid]; return !!a && a.correct===true && (a.conf==="unsure"||a.conf==="guess"); }
 function shuffle(a){ for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+function correctIdx(q){ for(var i=0;i<q.opts.length;i++){ if(q.opts[i][1]===1) return i; } return -1; }
+function mistakeOf(uid, chose){ return (HASMIS && MIS[uid+"|o|"+chose]) || "recall"; }
+function logMistake(uid, tag, src){
+  if(!tag) return;
+  store.hist.push({q:uid, m:tag, s:src, t:Date.now()});
+  if(store.hist.length>400) store.hist = store.hist.slice(-400);
+}
+function mmss(ms){
+  var s = Math.max(0, Math.round(ms/1000));
+  return Math.floor(s/60) + ":" + ("0"+(s%60)).slice(-2);
+}
+var CONFS = [["sure","Sure"],["unsure","Unsure"],["guess","Guessing"]];
+var CONFNAME = {sure:"Sure", unsure:"Unsure", guess:"Guessing"};
 
 function buildOrder(){
   var pool;
@@ -292,7 +382,7 @@ function buildOrder(){
     var sn = pool.filter(function(q){ return !!store.answers[q.uid]; });
     pool = un.concat(sn);
   }
-  order = pool; idx = 0; answered = null; optOrder = null;
+  order = pool; idx = 0; answered = null; optOrder = null; pendingConf = null;
 }
 
 function renderFigure(name){
@@ -300,21 +390,23 @@ function renderFigure(name){
   var box = document.createElement("div");
   box.className = "figbox";
   if(/\.svg$/i.test(name)){
-    var img = document.createElement("img");
-    img.src = name; img.alt = "";
+    var img = document.createElement("img"); img.src = name; img.alt = "";
     box.appendChild(img);
   } else if(window.FIGURES && window.FIGURES[name]){
     var f = window.FIGURES[name];
-    var holder = document.createElement("div");
-    holder.innerHTML = f.svg;
+    var holder = document.createElement("div"); holder.innerHTML = f.svg;
     box.appendChild(holder);
-    if(f.cap){
-      var cap = document.createElement("div");
-      cap.className = "figcap"; cap.textContent = f.cap;
-      box.appendChild(cap);
-    }
+    if(f.cap){ var cap = document.createElement("div"); cap.className="figcap"; cap.textContent=f.cap; box.appendChild(cap); }
   } else { return null; }
   return box;
+}
+
+function misBlock(tag){
+  if(!tag || !MISTAKES[tag]) return null;
+  var d = document.createElement("div");
+  d.className = "mistag";
+  d.innerHTML = "Mistake type: <b>"+MISTAKES[tag].name+"</b><span class='tip'>"+MISTAKES[tag].tip+"</span>";
+  return d;
 }
 
 function renderStats(){
@@ -331,7 +423,7 @@ function renderSectionChips(){
   function chip(label, val, cls, disabled){
     var b = document.createElement("button");
     b.className = "chip" + (cls?(" "+cls):"");
-    b.textContent = label;
+    b.textContent = label; b.type = "button";
     b.setAttribute("aria-pressed", view===val ? "true":"false");
     if(disabled) b.disabled = true;
     b.addEventListener("click", function(){ view = val; buildOrder(); renderAll(); });
@@ -370,15 +462,14 @@ function renderQuestion(){
     if(document.getElementById("t-shufflea").checked) shuffle(optOrder);
   }
 
-  var card = document.createElement("div");
-  card.className = "card";
+  var card = document.createElement("div"); card.className = "card";
 
   var meta = document.createElement("div"); meta.className = "meta";
   var ml = document.createElement("div");
   ml.className = "metaline u" + q.u;
   ml.textContent = q.short + " · " + q.topic + " · " + (idx+1) + " OF " + order.length + " IN THIS VIEW";
   var fb = document.createElement("button");
-  fb.className = "flag";
+  fb.className = "flag"; fb.type = "button";
   fb.setAttribute("aria-pressed", store.flags[q.uid] ? "true":"false");
   fb.textContent = store.flags[q.uid] ? "Flagged" : "Flag";
   fb.addEventListener("click", function(){
@@ -390,7 +481,6 @@ function renderQuestion(){
 
   var bar = document.createElement("div"); bar.className = "bar";
   var fill = document.createElement("i");
-  fill.className = "u" + q.u;
   fill.style.width = ((idx+1)/order.length*100)+"%";
   bar.appendChild(fill); card.appendChild(bar);
 
@@ -401,14 +491,41 @@ function renderQuestion(){
   var figEl = renderFigure(q.fig);
   if(figEl) card.appendChild(figEl);
 
+  if(!showing){
+    var cf = document.createElement("div"); cf.className = "conf";
+    var lab = document.createElement("span"); lab.className = "lab";
+    lab.textContent = "How sure are you?";
+    cf.appendChild(lab);
+    CONFS.forEach(function(c){
+      var b = document.createElement("button");
+      b.className = "cchip"; b.type = "button"; b.textContent = c[1];
+      b.setAttribute("aria-pressed", pendingConf===c[0] ? "true":"false");
+      b.addEventListener("click", function(){
+        pendingConf = (pendingConf===c[0]) ? null : c[0];
+        renderQuestion();
+      });
+      cf.appendChild(b);
+    });
+    card.appendChild(cf);
+  }
+
   if(showing){
-    var ci = -1;
-    for(var i=0;i<q.opts.length;i++){ if(q.opts[i][1]===1) ci = i; }
-    var got = answered === ci;
+    var ci = correctIdx(q), got = answered===ci;
     var ban = document.createElement("div");
     ban.className = "banner " + (got?"ok":"no");
     ban.textContent = got ? "That’s right." : "Not quite.";
     card.appendChild(ban);
+    var cv = confOf(q.uid);
+    if(cv){
+      var cl = document.createElement("div");
+      cl.className = "why"; cl.style.marginTop = "0"; cl.style.marginBottom = "11px";
+      cl.innerHTML = "You marked this: <b>"+CONFNAME[cv]+"</b>.";
+      card.appendChild(cl);
+    }
+    if(!got){
+      var mb = misBlock(misOf(q.uid));
+      if(mb) card.appendChild(mb);
+    }
   }
 
   var opts = document.createElement("div"); opts.className = "opts";
@@ -416,7 +533,7 @@ function renderQuestion(){
     var o = q.opts[oi];
     var holder = document.createElement("div");
     var b = document.createElement("button");
-    b.className = "opt"; b.innerHTML = o[0];
+    b.className = "opt"; b.type = "button"; b.innerHTML = o[0];
     if(showing){
       b.disabled = true;
       if(o[1]===1) b.className = "opt correct";
@@ -425,7 +542,11 @@ function renderQuestion(){
       b.addEventListener("click", function(){
         var before = b.getBoundingClientRect().top;
         answered = oi;
-        store.answers[q.uid] = {chose:oi, correct:o[1]===1};
+        var ok = o[1]===1;
+        var rec = {chose:oi, correct:ok, conf:pendingConf};
+        if(!ok){ rec.mis = mistakeOf(q.uid, oi); logMistake(q.uid, rec.mis, "practice"); }
+        store.answers[q.uid] = rec;
+        pendingConf = null;
         save(); renderStats(); renderSectionChips(); renderQuestion();
         var again = document.querySelectorAll("#qhost .opt");
         var k = 0;
@@ -458,13 +579,14 @@ function renderQuestion(){
 
   var nav = document.createElement("div"); nav.className = "nav";
   var back = document.createElement("button");
-  back.className = "btn ghost"; back.textContent = "Back"; back.disabled = idx===0;
-  back.addEventListener("click", function(){ if(idx>0){ idx--; answered=null; optOrder=null; renderQuestion(); land(); } });
+  back.className = "btn ghost"; back.type = "button"; back.textContent = "Back"; back.disabled = idx===0;
+  back.addEventListener("click", function(){ if(idx>0){ idx--; answered=null; optOrder=null; pendingConf=null; renderQuestion(); land(); } });
   var next = document.createElement("button");
-  next.className = "btn"; next.textContent = idx===order.length-1 ? "Start over" : "Next";
+  next.className = "btn"; next.type = "button";
+  next.textContent = idx===order.length-1 ? "Start over" : "Next";
   next.addEventListener("click", function(){
     idx = (idx===order.length-1) ? 0 : idx+1;
-    answered = null; optOrder = null; renderQuestion(); land();
+    answered = null; optOrder = null; pendingConf = null; renderQuestion(); land();
   });
   nav.appendChild(back); nav.appendChild(next); host.appendChild(nav);
 }
@@ -473,6 +595,188 @@ function land(){
   var card = document.querySelector("#qhost .card");
   if(!card) return;
   window.scrollTo(0, card.getBoundingClientRect().top + window.pageYOffset - 16);
+}
+
+/* ---------- Exam Mode ---------- */
+var examTimer = null;
+
+function startExam(limitMin){
+  var items = [];
+  EXAM_MIX.forEach(function(m){
+    var pool = shuffle(ALL.filter(function(q){ return q.sec===m[0]; }).slice());
+    pool.slice(0, m[1]).forEach(function(q){ items.push({id:q.uid, a:null, ok:null, mis:null}); });
+  });
+  shuffle(items);
+  store.exam = {items:items, i:0, start:Date.now(), limit:limitMin, done:false};
+  save(); renderExam();
+}
+function examLeft(e){ return e.limit ? Math.max(0, e.start + e.limit*60000 - Date.now()) : null; }
+
+function finishExam(timeUp){
+  var e = store.exam;
+  if(!e || e.done) return;
+  e.items.forEach(function(it){
+    var q = BYID[it.id];
+    if(!q) { it.ok = false; return; }
+    var ci = correctIdx(q);
+    it.ok = (it.a === ci);
+    if(!it.ok){ it.mis = (it.a==null) ? "recall" : mistakeOf(it.id, it.a); logMistake(it.id, it.mis, "exam"); }
+  });
+  e.done = true; e.end = Date.now(); e.timeUp = !!timeUp;
+  var right = e.items.filter(function(x){ return x.ok; }).length;
+  store.exams.push({t:e.end, score:right, of:e.items.length, mins:Math.max(1, Math.round((e.end-e.start)/60000))});
+  if(store.exams.length>20) store.exams = store.exams.slice(-20);
+  save(); renderExam(); renderStats();
+}
+
+function examStartHTML(){
+  var e = store.exam;
+  var h = '<div class="card"><h2 class="h2">'+((e&&e.done)?'Take another practice exam':'Practice exam')+'</h2>'+
+    '<p class="hint">60 questions drawn at random in the same proportions as your real Fall Final: '+
+    'Unit 0 eight, Unit 1 sixteen, Unit 2 fifteen, Unit 3 twenty-one. Nothing is graded until you finish, '+
+    'and your exam score is kept separate from your practice stats.</p><div class="nav">';
+  EXAM_LIMITS.forEach(function(L){
+    h += '<button class="btn'+(L[1]?' ghost':' ghost')+'" type="button" data-lim="'+L[1]+'">'+L[0]+'</button>';
+  });
+  h += '</div>';
+  if(store.exams.length){
+    h += '<div class="hist"><h4 class="subh">Your past attempts</h4><ol>'+
+      store.exams.slice().reverse().slice(0,6).map(function(x){
+        var d = new Date(x.t);
+        return '<li>'+d.toLocaleDateString("en-US",{month:"short",day:"numeric"})+': <b>'+x.score+' / '+x.of+'</b> ('+
+          Math.round(100*x.score/x.of)+'%) in '+x.mins+' min</li>';
+      }).join("")+'</ol></div>';
+  }
+  return h + '</div>';
+}
+
+function examReportHTML(e){
+  var right = e.items.filter(function(x){ return x.ok; }).length, n = e.items.length;
+  var h = '<div class="card"><h2 class="h2">Your exam: '+right+' / '+n+' ('+Math.round(100*right/n)+'%)</h2>'+
+    '<p class="hint">'+(e.timeUp?'Time ran out, so the exam was submitted automatically. ':'')+
+    'Finished in '+mmss(e.end-e.start)+'.</p><div class="secbars">';
+  EXAM_MIX.forEach(function(m){
+    var sec = UNITS.filter(function(s){ return s.key===m[0]; })[0];
+    var its = e.items.filter(function(x){ return BYID[x.id] && BYID[x.id].sec===m[0]; });
+    var r = its.filter(function(x){ return x.ok; }).length;
+    h += '<div class="sbrow"><span class="sbname"><span class="udot" style="background:'+sec.color+'"></span>'+
+      sec.short+'</span><span class="sbtrack"><i style="width:'+(its.length?100*r/its.length:0)+'%;background:'+sec.color+'"></i></span>'+
+      '<span class="sbval">'+r+' / '+its.length+'</span></div>';
+  });
+  h += '</div>';
+
+  var tally = {};
+  e.items.forEach(function(x){ if(x.mis) tally[x.mis] = (tally[x.mis]||0)+1; });
+  var top = Object.keys(tally).sort(function(a,b){ return tally[b]-tally[a]; }).slice(0,3);
+  if(top.length && HASMIS){
+    h += '<h4 class="subh">Your most common mistakes on this exam</h4>' + top.map(function(k){
+      return '<div class="mrow"><b>'+MISTAKES[k].name+'</b> <span class="pill bad">'+tally[k]+'×</span>'+
+        '<div class="tip">'+MISTAKES[k].tip+'</div></div>';
+    }).join("");
+  }
+
+  var missed = e.items.filter(function(x){ return !x.ok; });
+  h += '<h4 class="subh">'+(missed.length?'What you missed':'You got every question right.')+'</h4>';
+  missed.forEach(function(it){
+    var q = BYID[it.id]; if(!q) return;
+    var ci = correctIdx(q);
+    h += '<div class="exitem"><div class="metaline u'+q.u+'">'+q.short+' · '+q.topic+'</div>'+
+      '<p class="stem" style="font-size:17px">'+q.stem+'</p>'+
+      (it.mis && MISTAKES[it.mis] ? '<div class="mistag">Mistake type: <b>'+MISTAKES[it.mis].name+'</b><span class="tip">'+MISTAKES[it.mis].tip+'</span></div>' : '')+
+      '<div class="rchoice w"><b>You chose:</b> '+(it.a==null?'<i>No answer</i>':q.opts[it.a][0])+
+        (it.a!=null?'<div class="why no">'+q.opts[it.a][2]+'</div>':'')+'</div>'+
+      '<div class="rchoice c"><b>Correct answer:</b> '+q.opts[ci][0]+'<div class="why ok">'+q.opts[ci][2]+'</div></div>'+
+      '<div class="src"><b>Where to review this:</b> '+(window.REVIEW_SOURCES[q.topic]||("Your "+q.short+" notes."))+'</div></div>';
+  });
+  return h + '</div>';
+}
+
+function renderExam(){
+  var P = document.getElementById("p-exam");
+  if(examTimer){ clearInterval(examTimer); examTimer = null; }
+  var e = store.exam;
+
+  if(!e || e.done){
+    P.innerHTML = (e && e.done ? examReportHTML(e) : "") + examStartHTML();
+    P.querySelectorAll("[data-lim]").forEach(function(b){
+      b.addEventListener("click", function(){ startExam(parseInt(b.getAttribute("data-lim"),10)); });
+    });
+    return;
+  }
+
+  var it = e.items[e.i], q = BYID[it.id];
+  var answeredN = e.items.filter(function(x){ return x.a!=null; }).length;
+
+  var h = '<div class="card examhead"><div class="exrow"><b>Question '+(e.i+1)+' of '+e.items.length+'</b>'+
+    '<span class="timer" id="exTimer"></span>'+
+    '<span style="flex:1"></span>'+
+    '<button class="btn" type="button" id="exFinish">Finish exam</button></div>'+
+    '<div class="palette">'+e.items.map(function(x,k){
+      return '<button type="button" class="pbtn'+(x.a!=null?' done':'')+(k===e.i?' cur':'')+'" data-go="'+k+'" aria-label="Question '+(k+1)+(x.a!=null?', answered':', not answered')+'">'+(k+1)+'</button>';
+    }).join("")+'</div>'+
+    '<p class="hint" style="margin:10px 0 0">'+answeredN+' of '+e.items.length+' answered. Nothing is graded until you finish.</p></div>';
+
+  h += '<div class="card" id="excard"><div class="metaline u'+q.u+'">'+q.short+' · '+q.topic+'</div>'+
+    '<p class="stem" style="margin-top:10px">'+q.stem+'</p>';
+  P.innerHTML = h;
+
+  var excard = document.getElementById("excard");
+  var figEl = renderFigure(q.fig);
+  if(figEl) excard.appendChild(figEl);
+
+  var opts = document.createElement("div"); opts.className = "opts";
+  q.opts.forEach(function(o, oi){
+    var b = document.createElement("button");
+    b.className = "opt" + (it.a===oi ? " correct" : "");
+    b.type = "button"; b.innerHTML = o[0];
+    if(it.a===oi){ b.style.borderColor = "#1d5f86"; b.style.background = "#d9ebf6"; }
+    b.addEventListener("click", function(){
+      it.a = (it.a===oi) ? null : oi;
+      save(); renderExam();
+    });
+    opts.appendChild(b);
+  });
+  excard.appendChild(opts);
+
+  var nav = document.createElement("div"); nav.className = "nav"; nav.style.marginTop = "14px";
+  var prev = document.createElement("button");
+  prev.className = "btn ghost"; prev.type = "button"; prev.textContent = "Back"; prev.disabled = e.i===0;
+  prev.addEventListener("click", function(){ if(e.i>0){ e.i--; save(); renderExam(); } });
+  var nxt = document.createElement("button");
+  nxt.className = "btn"; nxt.type = "button";
+  nxt.textContent = e.i===e.items.length-1 ? "Last question" : "Next";
+  nxt.disabled = e.i===e.items.length-1;
+  nxt.addEventListener("click", function(){ if(e.i<e.items.length-1){ e.i++; save(); renderExam(); } });
+  nav.appendChild(prev); nav.appendChild(nxt);
+  excard.appendChild(nav);
+
+  P.querySelectorAll("[data-go]").forEach(function(b){
+    b.addEventListener("click", function(){ e.i = parseInt(b.getAttribute("data-go"),10); save(); renderExam(); });
+  });
+
+  var fin = document.getElementById("exFinish"), finArmed = false, finT = null;
+  fin.addEventListener("click", function(){
+    if(!finArmed){
+      finArmed = true; fin.className = "btn armed";
+      var left = e.items.length - e.items.filter(function(x){ return x.a!=null; }).length;
+      fin.textContent = left ? "Tap again: "+left+" unanswered" : "Tap again to finish";
+      finT = setTimeout(function(){ finArmed=false; fin.className="btn"; fin.textContent="Finish exam"; }, 4000);
+      return;
+    }
+    clearTimeout(finT); finishExam(false);
+  });
+
+  function tick(){
+    var t = document.getElementById("exTimer");
+    if(!t || !store.exam || store.exam.done){ if(examTimer){ clearInterval(examTimer); examTimer=null; } return; }
+    if(!store.exam.limit){ t.textContent = "No time limit"; return; }
+    var left = examLeft(store.exam);
+    t.textContent = "⏱ " + mmss(left) + " left";
+    if(left < 5*60000) t.classList.add("low"); else t.classList.remove("low");
+    if(left <= 0){ clearInterval(examTimer); examTimer = null; finishExam(true); }
+  }
+  tick();
+  examTimer = setInterval(tick, 1000);
 }
 
 /* ---------- tools ---------- */
@@ -491,33 +795,28 @@ function rebuildDecks(){
     q.opts.forEach(function(o){ if(o[1]!==1) autoDeck.push({stem:q.stem, bad:o[0], why:o[2]}); });
   });
   shuffle(autoDeck);
-  ["vocab","roots","auto"].forEach(function(k){ decks[k].i = 0; decks[k].flip = false; });
+  ["vocab","roots","auto"].forEach(function(k){ decks[k].i=0; decks[k].flip=false; });
 }
-
 function listFor(name){ return name==="vocab" ? vocabDeck : (name==="roots" ? rootDeck : autoDeck); }
-
 function renderDeck(name){
   var el = document.getElementById("f-"+name), c = document.getElementById("c-"+name);
   var d = decks[name], list = listFor(name);
-  if(!list.length){ el.className = "flip"; el.textContent = "Nothing in this deck."; c.textContent = ""; return; }
+  if(!list.length){ el.className="flip"; el.textContent="Nothing in this deck."; c.textContent=""; return; }
   if(d.i >= list.length) d.i = 0;
   var item = list[d.i];
   el.className = "flip" + (d.flip ? " back" : "");
   if(name==="auto"){
     el.innerHTML = d.flip ? item.why
-      : "<div><div style='font-size:14px;color:#4A4751;margin-bottom:9px'>"+item.stem+"</div><b>"+item.bad+"</b></div>";
-  } else {
-    el.innerHTML = d.flip ? item[1] : item[0];
-  }
+      : "<div><div style='font-size:14px;color:#4a5966;margin-bottom:9px'>"+item.stem+"</div><b>"+item.bad+"</b></div>";
+  } else { el.innerHTML = d.flip ? item[1] : item[0]; }
   c.textContent = (d.i+1)+" of "+list.length+(d.flip?"":" · tap to flip");
 }
-
 function renderSortSets(){
   var host = document.getElementById("sortsets");
   host.innerHTML = "";
   window.SORTERS.forEach(function(s, i){
     var b = document.createElement("button");
-    b.className = "chip"; b.textContent = s.name;
+    b.className = "chip"; b.type="button"; b.textContent = s.name;
     b.setAttribute("aria-pressed", sortSet===i ? "true":"false");
     b.addEventListener("click", function(){
       sortSet = i; sortDeck = shuffle(window.SORTERS[i].items.slice());
@@ -526,11 +825,10 @@ function renderSortSets(){
     host.appendChild(b);
   });
 }
-
 function renderSort(){
   var el = document.getElementById("f-sort"), host = document.getElementById("sortopts"), c = document.getElementById("c-sort");
   var set = window.SORTERS[sortSet];
-  if(!sortDeck.length){ el.textContent = "Nothing in this deck."; host.innerHTML=""; c.textContent=""; return; }
+  if(!sortDeck.length){ el.textContent="Nothing in this deck."; host.innerHTML=""; c.textContent=""; return; }
   if(sortI >= sortDeck.length) sortI = 0;
   var item = sortDeck[sortI];
   host.innerHTML = "";
@@ -538,31 +836,29 @@ function renderSort(){
     el.className = "flip"; el.innerHTML = item[0];
     set.choices.forEach(function(ch){
       var b = document.createElement("button");
-      b.className = "btn ghost"; b.textContent = ch;
+      b.className = "btn ghost"; b.type="button"; b.textContent = ch;
       b.addEventListener("click", function(){ sortAnswer = ch; renderSort(); });
       host.appendChild(b);
     });
   } else {
-    var right = sortAnswer === item[1];
+    var ok = sortAnswer === item[1];
     el.className = "flip back";
     el.innerHTML = "<div><div style='font-size:14px;margin-bottom:9px'>"+item[0]+"</div><b style='color:"+
-      (right?"#0f7a5a":"#A3283C")+"'>"+(right?"That’s right.":"Not quite.")+"</b>"+
-      "<div style='margin-top:7px'>Answer: "+item[1]+"</div></div>";
+      (ok?"#0f7a5a":"#a3283c")+"'>"+(ok?"That’s right.":"Not quite.")+"</b><div style='margin-top:7px'>Answer: "+item[1]+"</div></div>";
     var nb = document.createElement("button");
-    nb.className = "btn"; nb.textContent = "Next";
-    nb.addEventListener("click", function(){ sortI = (sortI+1)%sortDeck.length; sortAnswer = null; renderSort(); });
+    nb.className = "btn"; nb.type="button"; nb.textContent = "Next";
+    nb.addEventListener("click", function(){ sortI=(sortI+1)%sortDeck.length; sortAnswer=null; renderSort(); });
     host.appendChild(nb);
   }
   c.textContent = (sortI+1)+" of "+sortDeck.length;
 }
-
 function renderToolChips(){
   var host = document.getElementById("toolunits");
   host.innerHTML = "";
   function chip(label, val, cls){
     var b = document.createElement("button");
     b.className = "chip" + (cls?(" "+cls):"");
-    b.textContent = label;
+    b.type="button"; b.textContent = label;
     b.setAttribute("aria-pressed", toolUnit===val ? "true":"false");
     b.addEventListener("click", function(){
       toolUnit = val; rebuildDecks(); renderToolChips();
@@ -576,63 +872,118 @@ function renderToolChips(){
 
 /* ---------- review ---------- */
 var revFilter = "missed";
-function renderRevChips(){
-  var host = document.getElementById("revfilters");
-  host.innerHTML = "";
-  [["Missed ("+missedList().length+")","missed"],
-   ["Flagged ("+flaggedList().length+")","flagged"],
-   ["All answered ("+answeredList().length+")","all"],
-   ["Correct ("+correctList().length+")","correct"]].forEach(function(d){
-    var b = document.createElement("button");
-    b.className = "chip"; b.textContent = d[0];
-    b.setAttribute("aria-pressed", revFilter===d[1] ? "true":"false");
-    b.addEventListener("click", function(){ revFilter = d[1]; renderRevChips(); renderReview(); });
-    host.appendChild(b);
-  });
+
+function mistakeCardHTML(){
+  if(!HASMIS) return "";
+  var recent = store.hist.slice(-80), tally = {};
+  recent.forEach(function(x){ tally[x.m] = (tally[x.m]||0)+1; });
+  var keys = Object.keys(tally).sort(function(a,b){ return tally[b]-tally[a]; }).slice(0,3);
+  if(!keys.length){
+    return '<div class="card"><h2 class="h2">Your top mistakes</h2><p class="hint" style="margin:0">'+
+      'Every wrong answer is matched to the thinking error behind it, like swapping a pair or getting a direction backwards. '+
+      'Once you miss a few questions, your three most common mistake types show up here with a tip for fixing each one.</p></div>';
+  }
+  return '<div class="card"><h2 class="h2">Your top mistakes</h2><p class="hint">From your last '+recent.length+
+    ' wrong answers, in practice and exams. Tap one to see the questions it came from.</p>'+
+    keys.map(function(k,i){
+      return '<button class="mrow mbtn" type="button" data-mis="'+k+'" aria-pressed="'+(revFilter==="mis:"+k)+'">'+
+        '<span class="mrank">'+(i+1)+'</span><span><span><b>'+MISTAKES[k].name+'</b> <span class="pill bad">'+tally[k]+'×</span></span>'+
+        '<span class="tip">'+MISTAKES[k].tip+'</span></span></button>';
+    }).join("")+'</div>';
+}
+
+function revGroups(){
+  return {
+    missed:{name:"Missed", fn:function(u){ var a=store.answers[u]; return !!a && a.correct===false; },
+      empty:"Questions you get wrong will appear here, with your answer, the correct answer, and why."},
+    flagged:{name:"Flagged", fn:function(u){ return !!store.flags[u]; },
+      empty:"Questions you flag on the practice test will appear here so you can come back to them."},
+    confmiss:{name:"Confident misses", fn:isConfMiss,
+      empty:"Questions you marked “Sure” but got wrong show up here. These are the ideas to fix first."},
+    lucky:{name:"Lucky guesses", fn:isLucky,
+      empty:"Questions you got right but marked “Unsure” or “Guessing” show up here. Right this time, but worth another look."},
+    all:{name:"All answered", fn:function(u){ return !!store.answers[u]; },
+      empty:"Every question you answer will appear here."},
+    correct:{name:"Correct", fn:function(u){ var a=store.answers[u]; return !!a && a.correct===true; },
+      empty:"Questions you get right will appear here."}
+  };
 }
 
 function renderReview(){
+  var groups = revGroups(), g;
+  if(revFilter.indexOf("mis:")===0){
+    var tag = revFilter.slice(4);
+    g = {name:(MISTAKES[tag]?MISTAKES[tag].name:""),
+         fn:function(u){ var a=store.answers[u]; return !!a && a.correct===false && a.mis===tag; },
+         empty:"None of your current missed questions have this mistake type. You may have fixed it already."};
+  } else { g = groups[revFilter]; }
+
+  document.getElementById("miscard").innerHTML = mistakeCardHTML();
+  document.querySelectorAll("#miscard [data-mis]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var t = b.getAttribute("data-mis");
+      revFilter = (revFilter==="mis:"+t) ? "missed" : "mis:"+t;
+      renderReview();
+    });
+  });
+
+  var chips = document.getElementById("revfilters");
+  chips.innerHTML = Object.keys(groups).map(function(k){
+    var n = ALL.filter(function(q){ return groups[k].fn(q.uid); }).length;
+    return '<button class="chip" type="button" data-r="'+k+'" aria-pressed="'+(revFilter===k)+'">'+groups[k].name+' ('+n+')</button>';
+  }).join("");
+  chips.querySelectorAll(".chip").forEach(function(b){
+    b.addEventListener("click", function(){ revFilter = b.getAttribute("data-r"); renderReview(); });
+  });
+
   var host = document.getElementById("revhost");
   host.innerHTML = "";
-  var uids = revFilter==="missed" ? missedList()
-           : revFilter==="flagged" ? flaggedList()
-           : revFilter==="correct" ? correctList() : answeredList();
-  if(!uids.length){
-    var msgs = {
-      missed:"Questions you answer incorrectly will appear here, with both explanations and where to review.",
-      flagged:"Questions you flag with the Flag button will appear here.",
-      correct:"Questions you answer correctly will appear here.",
-      all:"Every question you answer will appear here."
-    };
+  var list = ALL.filter(function(q){ return g.fn(q.uid); });
+
+  if(revFilter.indexOf("mis:")===0){
+    var p = document.createElement("p");
+    p.className = "hint";
+    p.innerHTML = "Showing missed questions tagged <b>"+g.name+"</b>.";
+    host.appendChild(p);
+  }
+  if(!list.length){
     var e = document.createElement("div");
     e.className = "empty";
-    e.innerHTML = msgs[revFilter] + " <a id='gotest'>Go to the practice test.</a>";
+    e.innerHTML = g.empty + " <a id='gotest'>Go to the practice test.</a>";
     host.appendChild(e);
     document.getElementById("gotest").addEventListener("click", function(){ selectTab("p-test"); });
     return;
   }
-  uids.forEach(function(uid){
-    var q = byUid(uid); if(!q) return;
-    var rec = store.answers[uid], ci = -1;
-    for(var i=0;i<q.opts.length;i++){ if(q.opts[i][1]===1) ci = i; }
+
+  list.forEach(function(q){
+    var rec = store.answers[q.uid], ci = correctIdx(q);
     var d = document.createElement("div"); d.className = "rev";
     var tag = document.createElement("div");
     tag.className = "metaline u"+q.u; tag.style.marginBottom = "8px";
     tag.textContent = q.short + " · " + q.topic;
     d.appendChild(tag);
-    var qq = document.createElement("div"); qq.className = "q"; qq.innerHTML = q.stem; d.appendChild(qq);
+    var qq = document.createElement("div"); qq.className="q"; qq.innerHTML = q.stem; d.appendChild(qq);
     if(rec){
-      var ch = document.createElement("div"); ch.className = "line";
+      if(rec.conf){
+        var cl = document.createElement("div"); cl.className="line";
+        cl.innerHTML = "<span class='lab'>You marked this:</span> "+CONFNAME[rec.conf];
+        d.appendChild(cl);
+      }
+      if(rec.correct===false && rec.mis && MISTAKES[rec.mis]){
+        var mb = misBlock(rec.mis);
+        if(mb) d.appendChild(mb);
+      }
+      var ch = document.createElement("div"); ch.className="line";
       ch.innerHTML = "<span class='lab'>You chose:</span> " + q.opts[rec.chose][0]; d.appendChild(ch);
-      var cw = document.createElement("div"); cw.className = "line";
+      var cw = document.createElement("div"); cw.className="line";
       cw.innerHTML = "<span class='lab'>Why that one " + (rec.correct?"works":"fails") + ":</span> " + q.opts[rec.chose][2];
       d.appendChild(cw);
     }
-    var co = document.createElement("div"); co.className = "line";
+    var co = document.createElement("div"); co.className="line";
     co.innerHTML = "<span class='lab'>Correct answer:</span> " + q.opts[ci][0]; d.appendChild(co);
-    var ce = document.createElement("div"); ce.className = "line";
+    var ce = document.createElement("div"); ce.className="line";
     ce.innerHTML = "<span class='lab'>Why:</span> " + q.opts[ci][2]; d.appendChild(ce);
-    var s = document.createElement("div"); s.className = "src";
+    var s = document.createElement("div"); s.className="src";
     s.innerHTML = "<b>Where to review this:</b> " + (window.REVIEW_SOURCES[q.topic] || "Your " + q.short + " notes.");
     d.appendChild(s);
     host.appendChild(d);
@@ -645,7 +996,9 @@ function selectTab(panelId){
   for(var i=0;i<tabs.length;i++) tabs[i].setAttribute("aria-selected", tabs[i].getAttribute("data-panel")===panelId ? "true":"false");
   var panels = document.querySelectorAll(".panel");
   for(var j=0;j<panels.length;j++) panels[j].className = "panel" + (panels[j].id===panelId ? " on":"");
-  if(panelId==="p-rev"){ renderRevChips(); renderReview(); }
+  if(panelId==="p-rev") renderReview();
+  if(panelId==="p-exam") renderExam();
+  if(panelId!=="p-exam" && examTimer){ clearInterval(examTimer); examTimer = null; }
 }
 document.querySelectorAll(".tab").forEach(function(t){
   t.addEventListener("click", function(){ selectTab(t.getAttribute("data-panel")); });
@@ -660,7 +1013,8 @@ resetBtn.addEventListener("click", function(){
   }
   clearTimeout(armTimer); armed = false;
   resetBtn.className = "resetbtn"; resetBtn.textContent = "Reset progress";
-  store = {answers:{}, flags:{}}; save(); buildOrder(); renderAll();
+  store = {answers:{}, flags:{}, hist:[], exam:null, exams:[]};
+  save(); buildOrder(); renderAll(); renderExam();
 });
 
 ["t-unseen","t-shuffleq","t-shufflea"].forEach(function(id){
@@ -681,6 +1035,9 @@ document.querySelectorAll("[data-deck]").forEach(function(b){
 });
 
 function renderAll(){ renderStats(); renderSectionChips(); renderQuestion(); }
+
+/* an expired exam left open in another session is closed out on load */
+if(store.exam && !store.exam.done && store.exam.limit && examLeft(store.exam) <= 0) finishExam(true);
 
 sortDeck = shuffle(window.SORTERS[0].items.slice());
 rebuildDecks();
